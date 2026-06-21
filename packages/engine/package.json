@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@pressh/core": "*",
-    "nodemailer": "^8.0.9",
+    "nodemailer": "^9.0.1",
     "sanitize-html": "^2.13.0",
     "zod": "4.4.3"
   },
