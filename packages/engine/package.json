@@ -18,7 +18,7 @@
   "dependencies": {
     "@pressh/core": "*",
     "nodemailer": "^8.0.9",
-    "sanitize-html": "^2.13.0",
+    "sanitize-html": "^2.17.6",
     "zod": "4.4.3"
   },
   "devDependencies": {
