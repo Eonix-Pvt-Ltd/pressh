@@ -25,6 +25,6 @@
     "@pressh/core": "*",
     "@pressh/engine": "*",
     "@pressh/runtime": "*",
-    "hono": "4.12.21"
+    "hono": "4.12.34"
   }
 }
