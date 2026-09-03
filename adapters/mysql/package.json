@@ -17,6 +17,6 @@
   },
   "dependencies": {
     "@pressh/core": "*",
-    "mysql2": "^3.11.0"
+    "mysql2": "^3.24.3"
   }
 }
